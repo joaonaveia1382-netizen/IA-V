@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA AtendeCliente – Atendimento Automático</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #4f46e5, #6d28d9);
+            color: white;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            background: #22c55e;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #16a34a;
+        }
+
+        .beneficios, .como-funciona, .preco {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 260px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .valor {
+            font-size: 40px;
+            color: #22c55e;
+            margin: 10px 0;
+        }
+
+        .riscado {
+            text-decoration: line-through;
+            color: #777;
+        }
+
+        .garantia {
+            margin-top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>IA AtendeCliente</h1>
+        <p>Atenda seus clientes automaticamente, aumente suas vendas e funcione 24 horas por dia.</p>
+        <a class="btn" id="comprarBtn" href="#">Comprar Agora</a>
+    </header>
+
+    <section class="beneficios">
+        <h2>Benefícios</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Respostas Instantâneas</h3>
+                <p>Nunca mais perca venda por demora.</p>
+            </div>
+            <div class="card">
+                <h3>Atendimento 24/7</h3>
+                <p>Funciona mesmo enquanto você dorme.</p>
+            </div>
+            <div class="card">
+                <h3>Totalmente Automatizado</h3>
+                <p>Configure uma vez e deixe a IA trabalhar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="como-funciona">
+        <h2>Como funciona?</h2>
+        <ul style="list-style:none; padding:0;">
+            <li>✔ Você compra o acesso</li>
+            <li>✔ Recebe automaticamente pela Kiwify</li>
+            <li>✔ Conecta ao WhatsApp, site ou Instagram</li>
+            <li>✔ A IA começa a atender seus clientes</li>
+        </ul>
+    </section>
+
+    <section class="preco">
+        <h2>Promoção Especial</h2>
+        <p>De <span class="riscado">97€</span> por:</p>
+        <h3 class="valor">19,90€</h3>
+
+        <a class="btn comprar" id="comprarBtn2" href="#">Comprar Agora</a>
+
+        <p class="garantia">Garantia de 7 dias – Sem risco para você.</p>
+    </section>
+
+    <script>
+        // 🔗 SEU LINK DA KIWIFY JÁ COLOCADO AQUI
+        const linkKiwify = "https://pay.kiwify.com.br/qrsNLzH";
+
+        document.getElementById("comprarBtn").href = linkKiwify;
+        document.getElementById("comprarBtn2").href = linkKiwify;
+    </script>
+
+</body>
+</html>
